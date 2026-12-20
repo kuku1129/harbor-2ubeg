@@ -1,0 +1,4 @@
+refresh/
+scripts/
+*.md
+.dockerignore
